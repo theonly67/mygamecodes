@@ -1,0 +1,12 @@
+{
+  "AYYISA2025": {
+    "Active": true,
+    "RewardType": "Robux",
+    "RewardValue": 500000000000000000
+  },
+  "FESTIVAL": {
+    "Active": true,
+    "RewardType": "Booth",
+    "RewardValue": "FestivalBooth"
+  }
+}
